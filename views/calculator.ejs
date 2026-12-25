@@ -1,0 +1,24 @@
+<%- include('partials/header', { title: 'Order calculator' }) %>
+<% if (errors.length) { %>
+<div class="error-box"><ul><% errors.forEach((e) => { %><li><%= e %></li><% }) %></ul></div>
+<% } %>
+<form method="get" action="/calculator">
+  <div class="form-group"><label for="subtotal">Subtotal (KZT)</label><input type="number" id="subtotal" name="subtotal" min="0.01" step="any" value="<%= values.subtotal %>" required></div>
+  <div class="form-group"><label for="distance">Distance (km)</label><input type="number" id="distance" name="distance" min="0.1" max="100" step="any" value="<%= values.distance %>" required></div>
+  <div class="form-group"><label for="rushHour">Rush hour</label><select id="rushHour" name="rushHour">
+    <option value="no">No</option><option value="yes" <%= values.rushHour === 'yes' ? 'selected' : '' %>>Yes</option>
+  </select></div>
+  <div class="form-group"><label for="promoCode">Promo code</label><input type="text" id="promoCode" name="promoCode" value="<%= values.promoCode %>"></div>
+  <div class="form-group"><label for="tipPercent">Tip (%)</label><input type="number" id="tipPercent" name="tipPercent" min="0" max="100" step="any" value="<%= values.tipPercent %>"></div>
+  <button class="btn" type="submit">Calculate total</button>
+</form>
+<% if (result) { %>
+<table class="result-table">
+  <tr><th>Delivery fee</th><td><%= result.deliveryFee %> KZT</td></tr>
+  <tr><th>Discount</th><td><%= result.discount %> KZT</td></tr>
+  <tr><th>Tip</th><td><%= result.tip %> KZT</td></tr>
+  <tr><th>Order tier</th><td><%= result.orderTier %></td></tr>
+  <tr class="total-row"><th>Total</th><td><%= result.total %> KZT</td></tr>
+</table>
+<% } %>
+<%- include('partials/footer') %>

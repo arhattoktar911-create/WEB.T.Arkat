@@ -1,0 +1,112 @@
+[
+  {
+    "id": "b88b01ad-6b9e-4e8b-b642-ac8324ba941f",
+    "name": "Margherita Pizza",
+    "category": "pizza",
+    "price": 2900,
+    "weightG": 450,
+    "isVegetarian": true,
+    "available": true,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-25T12:14:37.456Z"
+  },
+  {
+    "id": "536b8c4a-819e-40dc-a7f5-380f9d72679f",
+    "name": "Pepperoni Pizza",
+    "category": "pizza",
+    "price": 3400,
+    "weightG": 480,
+    "isVegetarian": false,
+    "available": true,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-25T12:16:58.884Z"
+  },
+  {
+    "id": "f042ee53-7503-4e8f-a0ab-8828e20ea8be",
+    "name": "Caesar Salad",
+    "category": "appetizer",
+    "price": 2200,
+    "weightG": 250,
+    "isVegetarian": false,
+    "available": true,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "bd1f5336-ade9-4ec0-b392-9af783d3b431",
+    "name": "Lentil Soup",
+    "category": "soup",
+    "price": 1400,
+    "weightG": 300,
+    "isVegetarian": true,
+    "available": true,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "d1b6e4a6-b156-453f-89d1-0f5fe82e469e",
+    "name": "Beshbarmak",
+    "category": "main",
+    "price": 4200,
+    "weightG": 500,
+    "isVegetarian": false,
+    "available": true,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "eb4355e0-4b4d-421d-86a9-c9687b7f7cd7",
+    "name": "Lagman",
+    "category": "main",
+    "price": 2600,
+    "weightG": 450,
+    "isVegetarian": false,
+    "available": true,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "234d9dde-2365-4fea-9943-b8469bb6018b",
+    "name": "Cheesecake",
+    "category": "dessert",
+    "price": 1800,
+    "weightG": 150,
+    "isVegetarian": true,
+    "available": true,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "26370d15-1d47-47f8-b237-7cdfca317879",
+    "name": "Lemonade",
+    "category": "drink",
+    "price": 900,
+    "weightG": 400,
+    "isVegetarian": true,
+    "available": true,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "4047f905-dd35-4398-b575-47e7130d8b84",
+    "name": "Arkat Toktar Special Burger",
+    "category": "main",
+    "price": 3100,
+    "weightG": 380,
+    "isVegetarian": false,
+    "available": true,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "b3fde98c-5332-47f7-acf8-39a5de36bd2a",
+    "name": "plov",
+    "category": "main",
+    "price": 2500,
+    "weightG": 400,
+    "isVegetarian": false,
+    "available": true,
+    "createdAt": "2026-12-25T12:19:38.850Z",
+    "updatedAt": "2026-12-25T12:19:38.850Z"
+  }
+]

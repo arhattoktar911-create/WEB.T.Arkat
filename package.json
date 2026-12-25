@@ -1,7 +1,7 @@
 {
-  "name": "web2asik1-variant15-arkat",
-  "version": "1.0.0",
-  "description": "Assignment 1 - Variant 15: Restaurant and Food Delivery (Arkat Toktar, ID: 253672)",
+  "name": "wt2-15-toktar",
+  "version": "2.0.0",
+  "description": "Assignment 2 - Variant 15: Restaurant and Food Delivery (Arkat Toktar, ID: 253672)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -11,6 +11,13 @@
   "author": "Arkat Toktar (253672)",
   "license": "ISC",
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
   }
 }

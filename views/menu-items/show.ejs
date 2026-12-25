@@ -1,0 +1,14 @@
+<%- include('../partials/header', { title: item.name }) %>
+<% if (message) { %><p class="message"><%= message %></p><% } %>
+<table class="result-table">
+  <% Object.entries(schema).forEach(([key, rule]) => { %>
+  <tr><th><%= rule.label %></th><td><%= rule.type === 'boolean' ? (item[key] ? 'Yes' : 'No') : item[key] %></td></tr>
+  <% }) %>
+  <tr><th>Created</th><td><%= item.createdAt %></td></tr>
+  <tr><th>Updated</th><td><%= item.updatedAt %></td></tr>
+</table>
+<p><a class="btn" href="/menu-items/<%= item.id %>/edit">Edit</a></p>
+<form method="post" action="/menu-items/<%= item.id %>/delete" data-confirm="Delete this item?">
+  <button class="btn btn-secondary" type="submit">Delete</button>
+</form>
+<%- include('../partials/footer') %>
