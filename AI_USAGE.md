@@ -11,3 +11,8 @@
 
 ## Verification
 - All routes, validation rules, status codes, and calculations are tested locally via `npm test` and browser/Postman checks.
+
+## Assignment 2
+- **Tool:** Claude (Anthropic).
+- **Used for:** Claude generated the Express application (routes, controllers, service, repository, middleware, EJS views), seed data, API tests, screenshots and README, based on the assignment text and my A1 code.
+- **What I changed myself:** TODO (describe your own changes before submitting).
