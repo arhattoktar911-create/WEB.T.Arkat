@@ -1,0 +1,27 @@
+<%- include('../partials/header', { title: form.title }) %>
+<% if (Object.keys(errors).length) { %>
+<div class="error-box"><ul><% Object.values(errors).forEach((e) => { %><li><%= e %></li><% }) %></ul></div>
+<% } %>
+<form method="post" action="<%= form.action %>">
+  <% Object.entries(schema).forEach(([key, rule]) => { %>
+  <div class="form-group <%= rule.type === 'boolean' ? 'check' : '' %>">
+    <% if (rule.type === 'boolean') { %>
+      <label><input type="checkbox" name="<%= key %>" <%= values[key] ? 'checked' : '' %>> <%= rule.label %></label>
+    <% } else { %>
+      <label for="<%= key %>"><%= rule.label %></label>
+      <% if (rule.type === 'enum') { %>
+        <select id="<%= key %>" name="<%= key %>" required>
+          <option value="">Choose</option>
+          <% rule.values.forEach((v) => { %><option <%= values[key] === v ? 'selected' : '' %>><%= v %></option><% }) %>
+        </select>
+      <% } else if (rule.type === 'string') { %>
+        <input type="text" id="<%= key %>" name="<%= key %>" value="<%= values[key] %>" minlength="<%= rule.min %>" maxlength="<%= rule.max %>" required>
+      <% } else { %>
+        <input type="number" id="<%= key %>" name="<%= key %>" value="<%= values[key] %>" min="<%= rule.min %>" max="<%= rule.max %>" step="<%= rule.type === 'integer' ? 1 : 'any' %>" required>
+      <% } %>
+    <% } %>
+  </div>
+  <% }) %>
+  <button class="btn" type="submit">Save item</button>
+</form>
+<%- include('../partials/footer') %>

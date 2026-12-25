@@ -1,0 +1,32 @@
+<%- include('../partials/header', { title: 'Menu' }) %>
+<% if (message) { %><p class="message"><%= message %></p><% } %>
+<p><a class="btn" href="/menu-items/new">Add item</a></p>
+<form class="filters" method="get" action="/menu-items">
+  <div><label for="q">Search by name</label><input type="text" id="q" name="q" value="<%= query.q || '' %>"></div>
+  <div><label for="category">Category</label><select id="category" name="category">
+    <option value="">All</option>
+    <% CATEGORIES.forEach((c) => { %><option <%= query.category === c ? 'selected' : '' %>><%= c %></option><% }) %>
+  </select></div>
+  <div><label for="sort">Sort by</label><select id="sort" name="sort">
+    <option value="">Default</option>
+    <% sortFields.forEach((f) => { %><option <%= query.sort === f ? 'selected' : '' %>><%= f %></option><% }) %>
+  </select></div>
+  <div><label for="order">Order</label><select id="order" name="order">
+    <option value="asc">Ascending</option>
+    <option value="desc" <%= query.order === 'desc' ? 'selected' : '' %>>Descending</option>
+  </select></div>
+  <button class="btn" type="submit">Apply</button>
+</form>
+<% if (!items.length) { %><p>No menu items match. Change the filters or add an item.</p><% } else { %>
+<div class="table-wrap"><table class="result-table">
+  <tr><th>Name</th><th>Category</th><th>Price, KZT</th><th>Weight, g</th><th>Available</th></tr>
+  <% items.forEach((item) => { %>
+  <tr>
+    <td><a href="/menu-items/<%= item.id %>"><%= item.name %></a></td>
+    <td><%= item.category %></td><td><%= item.price %></td><td><%= item.weightG %></td>
+    <td><%= item.available ? 'Yes' : 'No' %></td>
+  </tr>
+  <% }) %>
+</table></div>
+<% } %>
+<%- include('../partials/footer') %>
